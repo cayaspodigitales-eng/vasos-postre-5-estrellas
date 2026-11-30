@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasos de Postre 5 estrellas: Una guía rápida para un negocio rentable — cayaspo_digitales</title>
+
+  <!-- Tipografías editoriales: Playfair Display para títulos y Plus Jakarta Sans para lectura limpia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       SISTEMA DE VARIABLES EDITORIALES — PALETA "VITRINA DULCE & CINCO ESTRELLAS"
+       (#FFFBF5 Chantilly | #D94E78 Frambuesa | #D4A038 Dorado Caramelo |
+        #4A2E26 Mocha Profundo | #A8DFD0 Menta Pastel | #E3C9F0 Lila Suave)
+       ========================================================================== */
+    :root {
+      --bg-page: #FFFBF5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #FFF4E4;
+      --bg-nav: rgba(255, 251, 245, 0.94);
+      --text-primary: #4A2E26;
+      --text-secondary: #755349;
+      --border-subtle: #EDDDC8;
+      --accent-brand: #D94E78;
+      --accent-brand-hover: #BE3D65;
+      --accent-gold: #D4A038;
+      --accent-gold-dark: #9B711E;
+      --pastel-mint: #A8DFD0;
+      --pastel-lilac: #E3C9F0;
+      --tip-bg: #FFF4E4;
+      --shadow-card: 0 10px 32px rgba(74, 46, 38, 0.06);
+      --font-size-base: 16px;
+    }
+
+    html.dark {
+      --bg-page: #1E120F;
+      --bg-card: #2A1915;
+      --bg-subtle: #36201B;
+      --bg-nav: rgba(30, 18, 15, 0.94);
+      --text-primary: #FFFBF5;
+      --text-secondary: #DFCBBF;
+      --border-subtle: rgba(212, 160, 56, 0.28);
+      --accent-brand: #E66A8E;
+      --accent-brand-hover: #F082A2;
+      --accent-gold: #D4A038;
+      --accent-gold-dark: #F0C46B;
+      --pastel-mint: #A8DFD0;
+      --pastel-lilac: #E3C9F0;
+      --tip-bg: #36201B;
+      --shadow-card: 0 12px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    /* ==========================================================================
+       RESET & TIPOGRAFÍA BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: var(--font-size-base);
+      scroll-behavior: smooth;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    /* ==========================================================================
+       BARRA SUPERIOR FIJA (NAVEGACIÓN, LOTE 1x/2x/3x, A-/A+, MODO CLARO/OSCURO, PDF)
+       ========================================================================== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-nav);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0.68rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--accent-brand);
+    }
+
+    .brand-stars {
+      color: var(--accent-gold);
+      letter-spacing: 0.08em;
+      font-size: 0.72rem;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .module-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 0.4rem 2rem 0.4rem 0.78rem;
+      font-size: 0.79rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23D94E78' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.65rem center;
+      max-width: 265px;
+    }
+
+    .module-select:focus {
+      outline: none;
+      border-color: var(--accent-brand);
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .tool-group-label {
+      padding: 0.38rem 0.62rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      border-right: 1px solid var(--border-subtle);
+      background-color: var(--bg-subtle);
+    }
+
+    .tool-btn {
+      padding: 0.38rem 0.66rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .tool-btn:hover {
+      background-color: var(--bg-subtle);
+      color: var(--accent-brand);
+    }
+
+    .tool-btn.active {
+      background-color: #D94E78;
+      color: #FFFBF5;
+    }
+
+    .tool-btn + .tool-btn {
+      border-left: 1px solid var(--border-subtle);
+    }
+
+    .tool-btn-standalone {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .tool-btn-standalone:hover {
+      border-color: var(--accent-brand);
+      color: var(--accent-brand);
+    }
+
+    .tool-btn-print {
+      background-color: #D94E78;
+      color: #FFFBF5;
+      border-radius: 9px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .tool-btn-print:hover {
+      background-color: #BE3D65;
+    }
+
+    /* ==========================================================================
+       CONTENEDOR PANORÁMICO HORIZONTAL (1220px DE ANCHO)
+       ========================================================================== */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 5rem;
+    }
+
+    /* ==========================================================================
+       1. PORTADA HORIZONTAL PANORÁMICA (IMAGEN A LA IZQUIERDA, DATOS A LA DERECHA)
+       ========================================================================== */
+    .cover-card {
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-subtle);
+      border-left: 6px solid var(--accent-gold);
+      border-radius: 22px;
+      padding: 2.4rem 2.75rem;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 2.75rem;
+      align-items: center;
+      margin-bottom: 2.75rem;
+    }
+
+    .cover-media {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid #D4A038;
+      background-color: var(--bg-subtle);
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 12px 26px rgba(74, 46, 38, 0.09);
+    }
+
+    .cover-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .cover-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFFBF5;
+      background-color: #D94E78;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+    }
+
+    .cover-stars-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #4A2E26;
+      background-color: #FFF4E4;
+      border: 1px solid #D4A038;
+      padding: 0.26rem 0.78rem;
+      border-radius: 999px;
+    }
+
+    .cover-stars-pill span.stars {
+      color: #D4A038;
+      letter-spacing: 0.08em;
+    }
+
+    .cover-title {
+      font-size: clamp(2rem, 3.4vw, 2.85rem);
+      line-height: 1.14;
+      margin-bottom: 0.65rem;
+      color: var(--text-primary);
+    }
+
+    .cover-title .highlight-pink {
+      color: var(--accent-brand);
+    }
+
+    .cover-subtitle {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.18rem;
+      color: var(--accent-gold-dark);
+      margin-bottom: 1rem;
+    }
+
+    .cover-desc {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      max-width: 56ch;
+    }
+
+    .cover-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .meta-chip {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #4A2E26;
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .chip-mint { background-color: #A8DFD0; }
+    .chip-lilac { background-color: #E3C9F0; }
+    .chip-gold { background-color: #FFF4E4; border: 1px solid #D4A038; }
+
+    .cover-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .btn-primary {
+      background-color: #D94E78;
+      color: #FFFBF5;
+      padding: 0.74rem 1.5rem;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #BE3D65;
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp-subtle {
+      border: 1.5px solid #D4A038;
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      padding: 0.7rem 1.3rem;
+      border-radius: 10px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-whatsapp-subtle:hover {
+      border-color: #D94E78;
+      color: var(--accent-brand);
+    }
+
+    /* ==========================================================================
+       2. ÍNDICE EDITORIAL EN CUADRÍCULA HORIZONTAL DE 5 TARJETAS
+       ========================================================================== */
+    .toc-section {
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 2rem 2.25rem;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 3rem;
+    }
+
+    .toc-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.4rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    .section-kicker {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      margin-bottom: 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .toc-heading {
+      font-size: 1.58rem;
+      color: var(--accent-brand);
+    }
+
+    .toc-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+    }
+
+    .toc-module-card {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid #D4A038;
+      border-radius: 14px;
+      padding: 1.05rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .toc-module-card:hover {
+      border-color: #D94E78;
+      transform: translateY(-2px);
+    }
+
+    .toc-mod-num {
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+    }
+
+    .toc-module-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.32;
+      display: block;
+    }
+
+    .toc-module-title:hover {
+      color: var(--accent-brand);
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+      margin-top: 0.2rem;
+    }
+
+    .toc-list a {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: baseline;
+      gap: 0.38rem;
+      line-height: 1.38;
+      transition: color 0.2s ease;
+    }
+
+    .toc-list a:hover {
+      color: var(--accent-brand);
+    }
+
+    .toc-num {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--accent-brand);
+      min-width: 1.25rem;
+    }
+
+    /* ==========================================================================
+       ENCABEZADOS DE MÓDULO
+       ========================================================================== */
+    .module-section {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .module-header {
+      margin-bottom: 1.65rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid #D4A038;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+    }
+
+    .module-title {
+      font-size: clamp(1.5rem, 2.8vw, 1.95rem);
+      line-height: 1.2;
+      color: var(--accent-brand);
+      margin-bottom: 0.3rem;
+    }
+
+    .module-desc {
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+      max-width: 78ch;
+    }
+
+    /* ==========================================================================
+       3. MÓDULO 1: GUÍA PRÁCTICA (3 COLUMNAS) + TABLA DE RENDIMIENTO HORIZONTAL
+       ========================================================================== */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .rule-card {
+      background-color: #FFF4E4;
+      border: 1px solid #EBD6B7;
+      border-left: 4px solid #D4A038;
+      border-radius: 14px;
+      padding: 1.35rem 1.45rem;
+      color: #4A2E26;
+      box-shadow: var(--shadow-card);
+    }
+
+    html.dark .rule-card {
+      background-color: #36201B;
+      border-color: rgba(212, 160, 56, 0.32);
+      color: #FFFBF5;
+    }
+
+    .rule-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #9B711E;
+      margin-bottom: 0.4rem;
+    }
+
+    html.dark .rule-tag {
+      color: #F0C46B;
+    }
+
+    .rule-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      color: inherit;
+    }
+
+    .rule-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: inherit;
+      opacity: 0.93;
+    }
+
+    .rule-card li {
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .rule-card li::before {
+      content: "★";
+      position: absolute;
+      left: 0;
+      top: 0.05em;
+      font-size: 0.64rem;
+      color: #D4A038;
+    }
+
+    /* Tabla de Rendimiento Comercial */
+    .yield-guide-card {
+      background-color: var(--bg-card);
+      border: 1.5px solid #D4A038;
+      border-radius: 16px;
+      padding: 1.55rem 1.85rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .yield-guide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .yield-guide-header h3 {
+      font-size: 1.15rem;
+      color: var(--accent-brand);
+    }
+
+    .yield-guide-note {
+      font-size: 0.81rem;
+      color: var(--text-secondary);
+    }
+
+    .yield-table-wrap {
+      overflow-x: auto;
+    }
+
+    .yield-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      text-align: left;
+    }
+
+    .yield-table th {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 700;
+      padding: 0.65rem 0.95rem;
+      border-bottom: 1.5px solid #D4A038;
+    }
+
+    .yield-table td {
+      padding: 0.62rem 0.95rem;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+
+    .yield-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge-mint {
+      display: inline-block;
+      background-color: #A8DFD0;
+      color: #4A2E26;
+      font-weight: 700;
+      font-size: 0.74rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .badge-lilac {
+      display: inline-block;
+      background-color: #E3C9F0;
+      color: #4A2E26;
+      font-weight: 700;
+      font-size: 0.74rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .badge-gold {
+      display: inline-block;
+      background-color: #FFF4E4;
+      border: 1px solid #D4A038;
+      color: #4A2E26;
+      font-weight: 700;
+      font-size: 0.74rem;
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    /* ==========================================================================
+       FICHAS DE RECETA EN FORMATO HORIZONTAL PANORÁMICO
+       (Izquierda: Foto apaisada + Ficha técnica | Derecha: Ingredientes & Armado en paralelo)
+       ========================================================================== */
+    .recipes-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.85rem;
+    }
+
+    .recipe-card {
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 1.75rem 2rem;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 4.5rem;
+    }
+
+    .recipe-landscape-grid {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .recipe-left-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .recipe-figure {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1.5px solid #D4A038;
+      background-color: var(--bg-subtle);
+    }
+
+    .recipe-figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .recipe-specs-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid #EBD6B7;
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+    }
+
+    html.dark .recipe-specs-box {
+      border-color: rgba(212, 160, 56, 0.28);
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      border-bottom: 1px dashed rgba(74, 46, 38, 0.14);
+      padding-bottom: 0.3rem;
+    }
+
+    html.dark .spec-row {
+      border-bottom-color: rgba(255, 251, 245, 0.15);
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spec-label {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .spec-value {
+      color: var(--text-primary);
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .spec-highlight {
+      color: var(--accent-brand);
+    }
+
+    /* Columna derecha apaisada: Encabezado + Sub-grid paralelo (Ingredientes | Pasos) + Tip */
+    .recipe-right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .recipe-header {
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .recipe-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1 1 280px;
+    }
+
+    .recipe-batch-control {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .recipe-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .recipe-tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .recipe-number {
+      display: inline-block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background-color: #D94E78;
+      color: #FFFBF5;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .recipe-vibe-tag {
+      display: inline-block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #4A2E26;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .vibe-lilac { background-color: #E3C9F0; }
+    .vibe-mint { background-color: #A8DFD0; }
+    .vibe-gold { background-color: #FFF4E4; border: 1px solid #D4A038; }
+
+    .recipe-title {
+      font-size: clamp(1.25rem, 2.1vw, 1.52rem);
+      line-height: 1.22;
+      color: var(--accent-brand);
+    }
+
+    .recipe-title.classic-mocha {
+      color: var(--text-primary);
+    }
+
+    /* Sub-cuadrícula horizontal en paralelo: Ingredientes (izq) | Armado paso a paso (der) */
+    .recipe-parallel-body {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .col-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .ingredients-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.44rem;
+    }
+
+    .ingredients-list li {
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      line-height: 1.48;
+    }
+
+    .ing-check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      cursor: pointer;
+    }
+
+    .ing-checkbox {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 15px;
+      height: 15px;
+      min-width: 15px;
+      border: 1.5px solid #D94E78;
+      border-radius: 4px;
+      margin-top: 0.22em;
+      background-color: var(--bg-card);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .ing-checkbox:checked {
+      background-color: #D94E78;
+    }
+
+    .ing-checkbox:checked::after {
+      content: "✓";
+      color: #FFFBF5;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .ing-checkbox:checked + span {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    .steps-list {
+      list-style: none;
+      counter-reset: step-counter;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .steps-list li {
+      counter-increment: step-counter;
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      padding-left: 1.75rem;
+      position: relative;
+      line-height: 1.52;
+    }
+
+    .steps-list li::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: 0;
+      top: 0.1em;
+      width: 1.25rem;
+      height: 1.25rem;
+      border-radius: 50%;
+      background-color: #D94E78;
+      color: #FFFBF5;
+      font-size: 0.69rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Caja de Consejo de Venta (#FFF4E4 con borde #D4A038) */
+    .recipe-tip {
+      background-color: var(--tip-bg);
+      border-left: 4px solid #D4A038;
+      border-radius: 10px;
+      padding: 0.78rem 1rem;
+      font-size: 0.83rem;
+      color: var(--text-primary);
+      line-height: 1.5;
+    }
+
+    .recipe-tip strong {
+      color: var(--accent-gold-dark);
+      font-weight: 700;
+    }
+
+    /* Respaldo visual elegante si falta una imagen en la carpeta */
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.25rem;
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+    }
+
+    .img-fallback-file {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #FFFBF5;
+      background-color: #D94E78;
+      padding: 0.22rem 0.62rem;
+      border-radius: 6px;
+      margin-bottom: 0.4rem;
+    }
+
+    .img-fallback-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       CIERRE Y CONTACTO WHATSAPP BUSINESS (FORMATO PANORÁMICO)
+       ========================================================================== */
+    .closing-card {
+      background-color: var(--bg-card);
+      border: 1.5px solid #D4A038;
+      border-radius: 20px;
+      padding: 2.35rem 2.75rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .closing-info {
+      max-width: 62ch;
+    }
+
+    .closing-stars {
+      color: #D4A038;
+      font-size: 0.95rem;
+      letter-spacing: 0.2em;
+      margin-bottom: 0.45rem;
+    }
+
+    .closing-brand {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      background-color: #E3C9F0;
+      color: #4A2E26;
+      padding: 0.24rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    .closing-title {
+      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+      color: var(--accent-brand);
+      margin-bottom: 0.55rem;
+    }
+
+    .closing-text {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .closing-cta-box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.65rem;
+    }
+
+    .btn-whatsapp-cta {
+      background-color: #D94E78;
+      color: #FFFBF5;
+      padding: 0.85rem 1.65rem;
+      border-radius: 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      box-shadow: 0 6px 18px rgba(217, 78, 120, 0.25);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-whatsapp-cta:hover {
+      background-color: #BE3D65;
+      transform: translateY(-1px);
+    }
+
+    .closing-handle {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE TABLET Y MÓVIL
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .toc-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .recipe-landscape-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 1.5rem;
+      }
+
+      .recipe-parallel-body {
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cover-card {
+        grid-template-columns: 1fr;
+        padding: 1.65rem;
+        gap: 1.5rem;
+      }
+
+      .toc-cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .rules-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .recipe-card {
+        padding: 1.35rem;
+      }
+
+      .recipe-landscape-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      .closing-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.75rem;
+      }
+
+      .closing-cta-box {
+        align-items: flex-start;
+      }
+    }
+
+    /* ==========================================================================
+       ESTILOS DE IMPRESIÓN HORIZONTAL / GUARDAR COMO PDF (A4 LANDSCAPE)
+       ========================================================================== */
+    @media print {
+      @page {
+        size: A4 landscape;
+        margin: 1.1cm;
+      }
+
+      html, body {
+        background: #FFFFFF !important;
+        color: #4A2E26 !important;
+        font-size: 9.5pt !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      .cover-card,
+      .toc-section,
+      .rule-card,
+      .yield-guide-card,
+      .recipe-card,
+      .closing-card {
+        box-shadow: none !important;
+        border: 1px solid #D4A038 !important;
+        background: #FFFFFF !important;
+      }
+
+      .cover-card {
+        break-after: page;
+        page-break-after: always;
+      }
+
+      .toc-section {
+        break-after: page;
+        page-break-after: always;
+      }
+
+      .recipe-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 1.1rem !important;
+        padding: 1.1rem 1.35rem !important;
+      }
+
+      .recipe-landscape-grid {
+        grid-template-columns: 240px 1fr !important;
+        gap: 1.25rem !important;
+      }
+
+      .recipe-parallel-body {
+        grid-template-columns: 0.9fr 1.1fr !important;
+        gap: 1.1rem !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       BARRA SUPERIOR FIJA (NAVEGACIÓN, LOTE GLOBAL 1x/2x/3x, A-/A+, TEMA, PDF)
+       ======================================================================== -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a href="#portada" class="brand-link">
+        <span>cayaspo_digitales</span>
+        <span class="brand-stars" aria-hidden="true">★★★★★</span>
+      </a>
+
+      <div class="toolbar-controls">
+        <!-- 1. Selector de navegación rápida por Módulos -->
+        <label for="moduleNav" style="position:absolute;width:1px;height:1px;overflow:hidden;">Navegar por módulos</label>
+        <select id="moduleNav" class="module-select" aria-label="Navegar por módulos">
+          <option value="#portada">Portada</option>
+          <option value="#indice">Índice General</option>
+          <option value="#modulo-1">Módulo 1 · Guía para Emprender</option>
+          <option value="#modulo-2">Módulo 2 · Vasos de Donas</option>
+          <option value="#modulo-3">Módulo 3 · Vasos de Gomitas</option>
+          <option value="#modulo-4">Módulo 4 · Vasos Clásicos de Vitrina</option>
+          <option value="#modulo-5">Módulo 5 · Cremas Base y Salsas</option>
+          <option value="#contacto">Contacto WhatsApp</option>
+        </select>
+
+        <!-- 2. Botones A− / A+ -->
+        <div class="tool-group" role="group" aria-label="Ajustar tamaño de lectura">
+          <button type="button" id="fontDecrease" class="tool-btn" title="Reducir tamaño de letra">A−</button>
+          <button type="button" id="fontIncrease" class="tool-btn" title="Aumentar tamaño de letra">A+</button>
+        </div>
+
+        <!-- 3. Modo Claro / Oscuro -->
+        <button type="button" id="themeToggle" class="tool-btn-standalone" aria-label="Cambiar modo claro u oscuro">
+          <span id="themeIcon">◐</span>
+          <span id="themeLabel">Oscuro</span>
+        </button>
+
+        <!-- 4. Imprimir / Guardar PDF en Horizontal -->
+        <button type="button" onclick="window.print()" class="tool-btn-print">
+          <span>Imprimir / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ======================================================================
+         1. PORTADA HORIZONTAL PANORÁMICA (IMAGEN IZQUIERDA | CONTENIDO DERECHA)
+         ====================================================================== -->
+    <section id="portada" class="cover-card">
+      <figure class="cover-media">
+        <img src="portada.jpg" alt="Portada Vasos de Postre 5 estrellas — cayaspo_digitales"
+             onerror="handleImgError(this, 'portada.jpg', 'Vasos de Postre 5 estrellas')" />
+      </figure>
+
+      <div>
+        <div class="cover-badges">
+          <span class="cover-eyebrow">cayaspo_digitales · @CAYASPO_DIGITALES</span>
+          <span class="cover-stars-pill"><span class="stars">★★★★★</span> EDICIÓN EMPRENDEDORES </span>
+        </div>
+
+        <h1 class="cover-title">
+          <span class="highlight-pink">Vasos de Postre 5 estrellas:</span> Una guía rápida para un negocio rentable
+        </h1>
+        <p class="cover-subtitle">Donas generosas, gomitas virales y clásicos de vitrina sin horno.</p>
+        <p class="cover-desc">
+          Manual práctico en formato panorámico con 12 preparaciones comerciales paso a paso, armado por capas visibles, control de conservación y cálculo automático de lotes para maximizar tus ganancias desde casa.
+        </p>
+
+        <div class="cover-meta-strip">
+          <span class="meta-chip chip-lilac">8–10 Mini Donas / Vaso</span>
+          <span class="meta-chip chip-mint">Vasos de Gomitas Virales</span>
+          <span class="meta-chip chip-gold">★ Sin Horno · Listo para Vender</span>
+        </div>
+
+        <div class="cover-actions">
+          <a href="#indice" class="btn-primary">Explorar recetario</a>
+          <a href="https://wa.me/584122985324?text=Hola%20cayaspo_digitales,%20quiero%20conocer%20m%C3%A1s%20recetarios%20digitales"
+             target="_blank" rel="noopener noreferrer" class="btn-whatsapp-subtle">
+            Catálogo en WhatsApp Business
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. ÍNDICE EDITORIAL EN CUADRÍCULA HORIZONTAL DE 5 TARJETAS
+         ====================================================================== -->
+    <nav id="indice" class="toc-section" aria-label="Índice del recetario">
+      <div class="toc-top-row">
+        <div>
+          <p class="section-kicker">★ Estructura Apaisada · 5 Módulos</p>
+          <h2 class="toc-heading">Índice General del Recetario</h2>
+        </div>
+        <span class="badge-gold">12 Preparaciones + Tabla Comercial</span>
+      </div>
+
+      <div class="toc-cards-grid">
+        <div class="toc-module-card">
+          <span class="toc-mod-num">Módulo 01</span>
+          <a href="#modulo-1" class="toc-module-title">Guía Práctica para Emprender</a>
+          <ul class="toc-list">
+            <li><a href="#modulo-1"><span class="toc-num">★</span> Vasos 8, 10 y 12 oz, regla de capas, humedad y tabla comercial</a></li>
+          </ul>
+        </div>
+
+        <div class="toc-module-card">
+          <span class="toc-mod-num">Módulo 02</span>
+          <a href="#modulo-2" class="toc-module-title">Vasos Virales de Donas</a>
+          <ul class="toc-list">
+            <li><a href="#receta-1"><span class="toc-num">01</span> Mini Donas Glaseadas y Chocolate</a></li>
+            <li><a href="#receta-2"><span class="toc-num">02</span> Mini Donas con Arequipe y Maní</a></li>
+            <li><a href="#receta-3"><span class="toc-num">03</span> Mini Donas Azucaradas a la Canela</a></li>
+          </ul>
+        </div>
+
+        <div class="toc-module-card">
+          <span class="toc-mod-num">Módulo 03</span>
+          <a href="#modulo-3" class="toc-module-title">Vasos de Gomitas y Fiesta</a>
+          <ul class="toc-list">
+            <li><a href="#receta-4"><span class="toc-num">04</span> Gomitas Frutales y Crema Suave</a></li>
+            <li><a href="#receta-5"><span class="toc-num">05</span> Vaso Ácido Dulce (Cítricas)</a></li>
+            <li><a href="#receta-6"><span class="toc-num">06</span> Fiesta de Gomitas y Chispas</a></li>
+          </ul>
+        </div>
+
+        <div class="toc-module-card">
+          <span class="toc-mod-num">Módulo 04</span>
+          <a href="#modulo-4" class="toc-module-title">Vasos de Vitrina Clásicos</a>
+          <ul class="toc-list">
+            <li><a href="#receta-7"><span class="toc-num">07</span> Tres Leches Cremoso</a></li>
+            <li><a href="#receta-8"><span class="toc-num">08</span> Marquesa de Chocolate</a></li>
+            <li><a href="#receta-9"><span class="toc-num">09</span> Cheesecake Frío Fresa/Parchita</a></li>
+            <li><a href="#receta-10"><span class="toc-num">10</span> Tiramisú Exprés Sin Huevo</a></li>
+          </ul>
+        </div>
+
+        <div class="toc-module-card">
+          <span class="toc-mod-num">Módulo 05</span>
+          <a href="#modulo-5" class="toc-module-title">Cremas Base y Salsas</a>
+          <ul class="toc-list">
+            <li><a href="#receta-11"><span class="toc-num">11</span> Crema Base Estable Vainilla/Fresa</a></li>
+            <li><a href="#receta-12"><span class="toc-num">12</span> Salsa Fluida de Chocolate</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ======================================================================
+         3. MÓDULO 1: GUÍA PRÁCTICA PARA EMPRENDER CON VASOS RENTABLES
+         ====================================================================== -->
+    <section id="modulo-1" class="module-section">
+      <header class="module-header">
+        <div>
+          <p class="section-kicker">★ Módulo 1 · Estrategia Comercial</p>
+          <h2 class="module-title">Guía Práctica para Emprender con Vasos Rentables</h2>
+          <p class="module-desc">Claves de empaque, presentación visual y conservación para que tus vasos luzcan de vitrina 5 estrellas y maximicen tus ganancias.</p>
+        </div>
+      </header>
+
+      <div class="rules-grid">
+        <article class="rule-card">
+          <span class="rule-tag">★ 01 · Empaque</span>
+          <h3>Selección de Vasos y Tapas</h3>
+          <ul>
+            <li><strong>Vasos de 8 oz (240 ml):</strong> Ideales para venta rápida por unidad, gomitas y mesas de dulces.</li>
+            <li><strong>Vasos de 10 oz y 12 oz:</strong> Perfectos para vasos abundantes de 8 a 10 mini donas o Tres Leches.</li>
+            <li><strong>Tapa domo vs. plana:</strong> Usa domo cuando sobresalgan donas o copetes de crema; plana para apilar en nevera.</li>
+          </ul>
+        </article>
+
+        <article class="rule-card">
+          <span class="rule-tag">★ 02 · Regla de Oro</span>
+          <h3>Armado por Capas (Efecto Vitrina)</h3>
+          <ul>
+            <li><strong>Base firme:</strong> Coloca galleta triturada, bizcocho o crema espesa en el fondo para dar estabilidad.</li>
+            <li><strong>Paredes limpias:</strong> Dibuja hilos de salsa inclinando el vaso antes de agregar la crema.</li>
+            <li><strong>Relleno visible:</strong> Pega gomitas, frutas o donas glaseadas contra el plástico transparente.</li>
+          </ul>
+        </article>
+
+        <article class="rule-card">
+          <span class="rule-tag">★ 03 · Conservación</span>
+          <h3>Control de Humedad</h3>
+          <ul>
+            <li><strong>Donas y galletas crujientes:</strong> Ármalos máximo 4 a 6 horas antes de entregar para que no absorban humedad.</li>
+            <li><strong>Vasos de vitrina fría:</strong> Tres Leches, Marquesa, Cheesecake y Tiramisú duran hasta 3 días refrigerados.</li>
+            <li><strong>Temperatura de ingredientes:</strong> Las donas caseras deben estar 100 % frías antes de entrar al vaso.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Tabla de Rendimiento Comercial por Tamaño de Vaso -->
+      <div class="yield-guide-card">
+        <div class="yield-guide-header">
+          <h3>Tabla de Rendimiento Comercial por Tamaño de Vaso</h3>
+          <span class="yield-guide-note">Referencia por lote estándar para calcular costos y margen de ganancia</span>
+        </div>
+
+        <div class="yield-table-wrap">
+          <table class="yield-table">
+            <thead>
+              <tr>
+                <th>Línea / Tipo de Vaso</th>
+                <th>Capacidad y Tapa</th>
+                <th>Rendimiento por Lote Base</th>
+                <th>Etiqueta de Línea</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Vasos de Mini Donas (8–10 unid. c/u)</strong></td>
+                <td>10 oz – 12 oz con tapa domo</td>
+                <td><strong>4 vasos abundantes</strong> (32–36 mini donas)</td>
+                <td><span class="badge-lilac">Alta Rotación</span></td>
+              </tr>
+              <tr>
+                <td><strong>Vasos de Gomitas y Fiesta</strong></td>
+                <td>8 oz (240 ml) tapa domo o plana</td>
+                <td><strong>6 a 8 vasos</strong></td>
+                <td><span class="badge-mint">Viral &amp; Infantil</span></td>
+              </tr>
+              <tr>
+                <td><strong>Vasos de Vitrina Clásicos</strong></td>
+                <td>8 oz – 10 oz tapa plana</td>
+                <td><strong>8 vasos</strong> (Tres Leches, Marquesa, Cheesecake, Tiramisú)</td>
+                <td><span class="badge-gold">Ticket Seguro ★</span></td>
+              </tr>
+              <tr>
+                <td><strong>Cremas Base y Salsas de Armado</strong></td>
+                <td>Uso transversal en producción</td>
+                <td><strong>8–10 vasos</strong> (crema) / <strong>15–18 vasos</strong> (salsa)</td>
+                <td><span class="badge-gold">Base Rentable</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENEDOR DINÁMICO DE MÓDULOS 2 AL 5 (12 RECETAS EN FORMATO APAISADO) -->
+    <div id="modulesContainer"></div>
+
+    <!-- ======================================================================
+         CIERRE Y CONTACTO WHATSAPP BUSINESS (PANORÁMICO)
+         ====================================================================== -->
+    <section id="contacto" class="closing-card">
+      <div class="closing-info">
+        <p class="closing-stars" aria-hidden="true">★★★★★</p>
+        <p class="closing-brand">cayaspo_digitales</p>
+        <h2 class="closing-title">¿Lista para hacer crecer tu catálogo de postres?</h2>
+        <p class="closing-text">
+          Gracias por elegir <strong>Vasos de Postre 5 estrellas</strong>. Escríbenos directamente a nuestro WhatsApp Business para conocer otros recetarios digitales de repostería rentable y lanzamientos exclusivos.
+        </p>
+      </div>
+
+      <div class="closing-cta-box">
+        <a href="https://wa.me/584122985324?text=Hola%20cayaspo_digitales,%20quiero%20conocer%20m%C3%A1s%20recetarios%20digitales"
+           target="_blank" rel="noopener noreferrer" class="btn-whatsapp-cta">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span>Conocer más recetarios en WhatsApp Business</span>
+        </a>
+        <p class="closing-handle">@CAYASPO_DIGITALES · VITRINA DULCE &amp; CINCO ESTRELLAS</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // ==========================================================================
+    // DATOS ESTRUCTURADOS DE LOS MÓDULOS 2 AL 5 (12 PREPARACIONES COMPLETAS)
+    // ==========================================================================
+    const MODULES_DATA = [
+      {
+        id: "modulo-2",
+        kicker: "★ Módulo 2 · Vasos de Donas",
+        title: "Vasos Virales de Donas (Alta Rotación)",
+        description: "Presentación abundante de 8 a 10 mini donas por vaso con tapa domo, salsas fluidas y toppings visibles que justifican un excelente precio unitario.",
+        recipes: [
+          {
+            num: 1,
+            title: "Vaso de Mini Donas Glaseadas y Chocolate (Surtido Abundante)",
+            image: "vaso-donas-chocolate.jpg",
+            vibeLabel: "8 Mini Donas / Vaso",
+            vibeClass: "vibe-lilac",
+            prep: "15 min",
+            rest: "No requiere",
+            cupSize: "10 oz – 12 oz (domo)",
+            baseYieldCount: 4,
+            yieldUnit: "vasos abundantes",
+            ingredients: [
+              { qty: 32, unit: "mini donas glaseadas o bañadas en chocolate, fresa o vainilla con chispas (8 por vaso)" },
+              { qty: 150, unit: "g de salsa de chocolate fluida o cobertura derretida" },
+              { qty: 150, unit: "ml de crema chantillí batida firme o crema base (opcional, para intercalar o coronar)" },
+              { qty: 4, unit: "cucharadas de chispas de colores o lluvia de chocolate" }
+            ],
+            steps: [
+              "Si vas a usar salsa de chocolate o crema base, haz un hilo ligero por el interior del vaso transparente o coloca una base mínima para dar soporte.",
+              "Acomoda las primeras 4 mini donas pegadas a las paredes del vaso para que los glaseados y chispas queden bien visibles desde afuera.",
+              "Añade un toque de salsa o una pequeña capa de crema si deseas dar jugosidad entre capas.",
+              "Coloca las siguientes 3 o 4 mini donas llenando hasta el borde superior y haciendo volumen en la tapa domo.",
+              "Termina con un hilo de chocolate o chispas extras y cierra con tapa domo para lucir el vaso completo."
+            ],
+            tip: "Llenar el vaso con 7 a 10 mini donitas bien acomodadas hace que el producto se vea generoso, irresistible en vitrina y justifique un mejor margen de venta."
+          },
+          {
+            num: 2,
+            title: "Vaso de Mini Donas con Arequipe y Maní Crocante",
+            image: "vaso-donas-arequipe.jpg",
+            vibeLabel: "8 Mini Donas / Vaso",
+            vibeClass: "vibe-lilac",
+            prep: "15 min",
+            rest: "No requiere",
+            cupSize: "10 oz – 12 oz (domo)",
+            baseYieldCount: 4,
+            yieldUnit: "vasos abundantes",
+            ingredients: [
+              { qty: 32, unit: "mini donas suaves sin cobertura o con glaseado suave (8 por vaso)" },
+              { qty: 200, unit: "g de arequipe (dulce de leche) suavizado con 2 cucharadas de leche líquida" },
+              { qty: 150, unit: "g de crema suave de queso o chantillí poco dulce" },
+              { qty: 90, unit: "g de maní tostado triturado (sin sal)" }
+            ],
+            steps: [
+              "Suaviza el arequipe con la leche líquida hasta que fluya con facilidad sin perder cuerpo.",
+              "Acomoda una primera tanda de mini donas en el fondo del vaso y vierte un chorrito de arequipe con un poco de maní triturado.",
+              "Añade una capa ligera de crema suave o coloca más mini donas encima, presionando suavemente para que encajen bien.",
+              "Completa el vaso hasta el borde con el resto de las mini donas, bañando con arequipe y espolvoreando maní tostado.",
+              "Coloca la tapa domo asegurándote de que el arequipe y el maní se aprecien en la cúpula superior."
+            ],
+            tip: "Si las mini donas ya vienen bañadas en chocolate o glaseado, basta con un hilo de arequipe y maní arriba para no saturar el dulzor."
+          },
+          {
+            num: 3,
+            title: "Vaso de Mini Donas Azucaradas a la Canela",
+            image: "vaso-donas-canela.jpg",
+            vibeLabel: "8 a 10 Donas / Vaso",
+            vibeClass: "vibe-lilac",
+            prep: "15 min",
+            rest: "No requiere",
+            cupSize: "10 oz – 12 oz (domo)",
+            baseYieldCount: 4,
+            yieldUnit: "vasos abundantes",
+            ingredients: [
+              { qty: 36, unit: "mini donas clásicas pasadas por azúcar y canela (8 a 9 por vaso)" },
+              { qty: 150, unit: "g de leche condensada o crema de vainilla ligera (opcional para mojar o coronar)" },
+              { qty: 1, unit: "cucharadita extra de azúcar con canela para espolvorear" }
+            ],
+            steps: [
+              "Asegúrate de tener las mini donas completamente frías y recién espolvoreadas con azúcar y canela.",
+              "Acomoda las mini donas en capas ordenadas dentro del vaso transparente, distribuyéndolas desde la base hasta el tope.",
+              "Si el cliente prefiere un toque cremoso, agrega un hilo de leche condensada o un copete de crema de vainilla dentro de la tapa domo.",
+              "Espolvorea una pizca extra de canela y cierra con tapa domo."
+            ],
+            tip: "Al llevar azúcar y canela en seco, este vaso aguanta muy bien la exhibición en vitrina sin humedecerse rápido."
+          }
+        ]
+      },
+      {
+        id: "modulo-3",
+        kicker: "★ Módulo 3 · Vasos de Gomitas",
+        title: "Vasos de Gomitas y Estilo Fiesta",
+        description: "Combinaciones coloridas con anillo visual de gomitas pegadas al vaso, ideales para público joven, niños y eventos.",
+        recipes: [
+          {
+            num: 4,
+            title: "Vaso de Gomitas Frutales y Crema Suave",
+            image: "vaso-gomitas-frutales.jpg",
+            vibeLabel: "Línea Menta & Fiesta",
+            vibeClass: "vibe-mint",
+            prep: "15 min",
+            rest: "30 min frío",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 6,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 300, unit: "g de gomitas frutales variadas (ositos, aros de colores o moritas)" },
+              { qty: 300, unit: "ml de crema chantillí batida fría" },
+              { qty: 150, unit: "g de yogur natural firme o queso crema batido (para suavizar el dulzor)" },
+              { qty: 3, unit: "cucharadas de leche condensada" },
+              { qty: 6, unit: "cucharadas de suspiros (merenguitos) triturados o galleta de vainilla" }
+            ],
+            steps: [
+              "Mezcla la crema chantillí batida con el yogur natural y la leche condensada con movimientos envolventes hasta lograr una crema blanca suave.",
+              "En el fondo de cada vaso coloca 1 cucharada de merenguitos o galleta triturada y encima una capa de crema.",
+              "Acomoda una fila de gomitas de colores pegadas contra la pared transparente del vaso para crear un anillo visual llamativo.",
+              "Rellena el centro con más crema y algunas gomitas picadas.",
+              "Termina con un copete de crema y decora el tope con 4 o 5 gomitas enteras de colores vivos."
+            ],
+            tip: "No entierres las gomitas mucho tiempo antes en humedad líquida; al usar crema firme con yogur se mantienen suaves y con sus colores brillantes."
+          },
+          {
+            num: 5,
+            title: "Vaso Ácido Dulce (Gomitas Cítricas y Crema de Fresa o Limón)",
+            image: "vaso-gomitas-acidas.jpg",
+            vibeLabel: "Contraste Ácido-Dulce",
+            vibeClass: "vibe-mint",
+            prep: "15 min",
+            rest: "30 min frío",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 6,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 300, unit: "g de gomitas ácidas azucaradas (gusanitos, cintas o aros ácidos)" },
+              { qty: 350, unit: "g de crema base sabor fresa o limón (ver Módulo 5)" },
+              { qty: 100, unit: "g de sirope de fresa o mermelada ligera" },
+              { qty: 1, unit: "ralladura fina de limón verde" }
+            ],
+            steps: [
+              "Pinta ligeramente el interior de cada vaso con un hilo fino de sirope de fresa.",
+              "Coloca una primera capa de crema fría de fresa o limón en el fondo del vaso.",
+              "Añade una capa intermedia de gomitas ácidas colocando las más coloridas hacia el borde exterior.",
+              "Cubre con una segunda capa de crema suave hasta llenar el vaso.",
+              "Corona con gusanitos o cintas ácidas enrolladas en el tope y un toque de ralladura de limón fresco."
+            ],
+            tip: "Ofrece al cliente elegir entre base cremosa de fresa o base cítrica de limón; ambos sabores disparan la recompra."
+          },
+          {
+            num: 6,
+            title: "Vaso Fiesta de Gomitas, Galleta y Chispas",
+            image: "vaso-gomitas-fiesta.jpg",
+            vibeLabel: "Combo Cumpleaños",
+            vibeClass: "vibe-mint",
+            prep: "15 min",
+            rest: "No requiere",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 6,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 240, unit: "g de gomitas variadas en formas divertidas" },
+              { qty: 12, unit: "galletas dulces tipo María o de vainilla trituradas gruesas" },
+              { qty: 350, unit: "g de crema base de vainilla fría" },
+              { qty: 4, unit: "cucharadas de chispas de colores (lluvia de carnaval)" }
+            ],
+            steps: [
+              "Coloca en el fondo de cada vaso 2 cucharadas de galleta triturada gruesa.",
+              "Añade una capa generosa de crema base de vainilla.",
+              "Incorpora una capa de gomitas variadas y una cucharadita de chispas de colores pegadas al borde transparente.",
+              "Cubre con crema de vainilla y repite un toque final de galleta triturada en el centro.",
+              "Decora arriba con gomitas vistosas y lluvia de colores justo antes de tapar."
+            ],
+            tip: "Ideal para ofrecer por combos en cumpleaños infantiles, meriendas escolares o ferias de fin de semana."
+          }
+        ]
+      },
+      {
+        id: "modulo-4",
+        kicker: "★ Módulo 4 · Clásicos de Vitrina",
+        title: "Vasos de Vitrina Clásicos (Ticket Seguro Todo el Año)",
+        description: "Los postres favoritos que nunca pasan de moda, listos para refrigerar en vitrina y vender todos los días con excelente estabilidad.",
+        recipes: [
+          {
+            num: 7,
+            title: "Vaso de Tres Leches Cremoso",
+            image: "vaso-tres-leches.jpg",
+            classicTitle: true,
+            vibeLabel: "Clásico 5 Estrellas",
+            vibeClass: "vibe-gold",
+            prep: "25 min",
+            rest: "2 h frío",
+            cupSize: "10 oz (300 ml)",
+            baseYieldCount: 8,
+            yieldUnit: "vasos de 10 oz",
+            ingredients: [
+              { qty: 400, unit: "g de bizcocho de vainilla (o ponqué casero esponjoso) cortado en cubos o discos" },
+              { qty: 395, unit: "g (1 lata) de leche condensada" },
+              { qty: 360, unit: "g (1 lata) de leche evaporada" },
+              { qty: 250, unit: "ml de crema de leche líquida (o leche entera)" },
+              { qty: 1, unit: "cucharadita de esencia de vainilla" },
+              { qty: 250, unit: "ml de crema chantillí batida para cubrir + canela en polvo al gusto" }
+            ],
+            steps: [
+              "Licúa o bate la leche condensada, la leche evaporada, la crema de leche y la vainilla hasta integrar la mezcla tres leches.",
+              "Coloca una capa de bizcocho en el fondo de cada vaso y humedécelo generosamente con 3 a 4 cucharadas de la mezcla de leches.",
+              "Añade una capa delgada de crema chantillí batida en el medio.",
+              "Coloca una segunda capa de bizcocho, vuelve a humedecer muy bien con tres leches y deja reposar 5 minutos para que absorba.",
+              "Cubre el tope con crema chantillí decorada y espolvorea canela en polvo. Refrigera mínimo 2 horas."
+            ],
+            tip: "El vaso transparente deja ver el bizcocho jugoso; no escatimes en el remojo para que cada cucharada sea húmeda y memorable."
+          },
+          {
+            num: 8,
+            title: "Vaso de Marquesa de Chocolate y Galleta",
+            image: "vaso-marquesa-chocolate.jpg",
+            classicTitle: true,
+            vibeLabel: "Clásico Cacao",
+            vibeClass: "vibe-gold",
+            prep: "20 min",
+            rest: "3 h frío",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 8,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 300, unit: "g (2 paquetes) de galletas tipo María" },
+              { qty: 395, unit: "g (1 lata) de leche condensada" },
+              { qty: 250, unit: "ml de crema de leche fría" },
+              { qty: 150, unit: "g de chocolate semiamargo derretido (o 4 cdas colmadas de cacao + 1 cda de mantequilla)" },
+              { qty: 150, unit: "ml de leche líquida con 1 cucharadita de vainilla (para remojar)" },
+              { qty: 4, unit: "cucharadas de virutas o lluvia de chocolate para decorar" }
+            ],
+            steps: [
+              "Bate la leche condensada con la crema de leche y el chocolate derretido tibio hasta lograr una crema espesa y brillante.",
+              "Sumerge rápidamente cada galleta en la leche con vainilla (1 segundo para que no se deshaga).",
+              "En cada vaso alterna: 1 cucharada de crema de chocolate en el fondo, capa de galletas húmedas, crema y galletas, formando 3 pisos visibles.",
+              "Finaliza con una capa lisa de crema de chocolate en la superficie.",
+              "Decora con virutas de chocolate y refrigera al menos 3 horas antes de vender."
+            ],
+            tip: "Si quieres un acabado más llamativo en vitrina, intercala una capa fina de crema blanca en el medio para lograr efecto bicolor."
+          },
+          {
+            num: 9,
+            title: "Vaso de Cheesecake Frío de Fresa o Parchita",
+            image: "vaso-cheesecake.jpg",
+            classicTitle: true,
+            vibeLabel: "Sin Horno",
+            vibeClass: "vibe-gold",
+            prep: "20 min",
+            rest: "3 h frío",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 8,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 200, unit: "g de galletas dulces tipo María o digestivas trituradas" },
+              { qty: 80, unit: "g de mantequilla derretida" },
+              { qty: 300, unit: "g de queso crema a temperatura ambiente" },
+              { qty: 200, unit: "ml de crema chantillí batida fría" },
+              { qty: 200, unit: "g (½ lata) de leche condensada" },
+              { qty: 1, unit: "cucharadita de jugo de limón" },
+              { qty: 200, unit: "g de mermelada o reducción brillante de fresa o parchita" }
+            ],
+            steps: [
+              "Mezcla la galleta triturada con la mantequilla derretida hasta lograr textura de arena húmeda; reparte 2 cucharadas en el fondo de cada vaso y presiona ligeramente.",
+              "Bate el queso crema con la leche condensada y el jugo de limón sin dejar grumos; integra luego la crema chantillí con movimientos envolventes.",
+              "Vierte la crema de queso sobre la base de galleta llenando hasta ¾ partes del vaso y alisa la superficie.",
+              "Refrigera 1 hora para que tome cuerpo.",
+              "Cubre cada vaso con una capa brillante de mermelada de fresa o parchita y refrigera 2 horas más."
+            ],
+            tip: "La reducción de parchita (maracuyá) con semillas ofrece un color dorado intenso y un contraste ácido que equilibra el queso crema."
+          },
+          {
+            num: 10,
+            title: "Vaso de Tiramisú Exprés Sin Huevo",
+            image: "vaso-tiramisu.jpg",
+            classicTitle: true,
+            vibeLabel: "Gourmet Café",
+            vibeClass: "vibe-gold",
+            prep: "20 min",
+            rest: "3 h frío",
+            cupSize: "8 oz (240 ml)",
+            baseYieldCount: 8,
+            yieldUnit: "vasos de 8 oz",
+            ingredients: [
+              { qty: 24, unit: "plantillas (bizcochos de soletilla) o galletas tipo María" },
+              { qty: 250, unit: "g de queso crema suave" },
+              { qty: 250, unit: "ml de crema chantillí batida fría" },
+              { qty: 120, unit: "ml (½ taza) de leche condensada" },
+              { qty: 240, unit: "ml (1 taza) de café negro fuerte frío" },
+              { qty: 2, unit: "cucharadas de cacao amargo en polvo para espolvorear" }
+            ],
+            steps: [
+              "Bate el queso crema con la leche condensada hasta suavizar e integra la crema chantillí batida con movimientos envolventes.",
+              "Humedece rápidamente las plantillas en el café frío y colócalas como base en cada vaso.",
+              "Cubre con una capa generosa de crema de queso.",
+              "Repite una segunda capa de plantillas remojadas en café y finaliza con crema hasta el borde.",
+              "Refrigera mínimo 3 horas y espolvorea cacao amargo con colador fino justo antes de entregar."
+            ],
+            tip: "Espolvorea el cacao justo antes de vender para que conserve su aspecto seco y aterciopelado sin absorber humedad."
+          }
+        ]
+      },
+      {
+        id: "modulo-5",
+        kicker: "★ Módulo 5 · Producción Rápida",
+        title: "Cremas Base y Salsas de Armado",
+        description: "Preparaciones madre diseñadas para trabajar en serie, mantener firmeza en climas cálidos y agilizar el montaje de todos tus vasos.",
+        recipes: [
+          {
+            num: 11,
+            title: "Crema Base Estable de Vainilla o Fresa",
+            image: "crema-base.jpg",
+            vibeLabel: "Firme en Clima Cálido",
+            vibeClass: "vibe-gold",
+            prep: "10 min",
+            rest: "Uso inmediato",
+            cupSize: "850 ml aprox.",
+            baseYieldCount: 9,
+            yieldUnit: "vasos (8 a 10 vasos)",
+            ingredients: [
+              { qty: 500, unit: "ml de crema para batir (chantillí líquida muy fría)" },
+              { qty: 150, unit: "g de queso crema frío (aporta firmeza y evita que se baje con el calor)" },
+              { qty: 200, unit: "g (½ lata) de leche condensada fría" },
+              { qty: 1, unit: "cucharadita de esencia de vainilla (o 2 cucharadas de mermelada de fresa para versión rosa)" }
+            ],
+            steps: [
+              "Bate el queso crema frío con la leche condensada y la vainilla durante 1 minuto hasta que quede completamente liso.",
+              "Agrega la crema líquida muy fría y bate a velocidad media-alta hasta obtener picos firmes y cremosos.",
+              "Úsala de inmediato o guárdala en manga pastelera refrigerada para rellenar vasos sin manchar las paredes."
+            ],
+            tip: "Usar manga pastelera con boquilla lisa te permite rellenar 10 vasos en menos de 3 minutos con bordes impecables."
+          },
+          {
+            num: 12,
+            title: "Salsa Fluida de Chocolate para Paredes de Vaso",
+            image: "salsa-chocolate.jpg",
+            classicTitle: true,
+            vibeLabel: "Decoración Vitrina",
+            vibeClass: "vibe-gold",
+            prep: "8 min",
+            rest: "15 min templado",
+            cupSize: "300 g aprox.",
+            baseYieldCount: 16,
+            yieldUnit: "vasos decorados (15 a 18)",
+            ingredients: [
+              { qty: 150, unit: "g de chocolate de cobertura en trozos (o chispas)" },
+              { qty: 120, unit: "ml de crema de leche líquida (o leche evaporada)" },
+              { qty: 1, unit: "cucharadita de mantequilla sin sal" }
+            ],
+            steps: [
+              "Calienta la crema de leche hasta que esté a punto de hervir, retira del fuego y vierte sobre el chocolate picado.",
+              "Deja reposar 2 minutos, mezcla suavemente hasta obtener brillo y añade la mantequilla.",
+              "Deja enfriar a temperatura ambiente hasta que espese ligeramente y guárdala en un biberón de cocina para decorar rápido."
+            ],
+            tip: "Guarda el biberón en la nevera y caliéntalo solo 8 segundos en microondas o baño María suave antes de decorar cada tanda."
+          }
+        ]
+      }
+    ];
+
+    // Estado independiente de multiplicador de lote por número de receta (por defecto 1x)
+    const recipeMultipliers = {};
+
+    // ==========================================================================
+    // RENDERIZADO DE MÓDULOS Y FICHAS DE RECETA EN FORMATO HORIZONTAL
+    // ==========================================================================
+    function handleImgError(imgEl, filename, title) {
+      const parent = imgEl.parentElement;
+      if (!parent) return;
+      imgEl.remove();
+      const placeholder = document.createElement("div");
+      placeholder.className = "img-fallback";
+      placeholder.innerHTML = `
+        <span class="img-fallback-file">${filename}</span>
+        <span class="img-fallback-title">${title}</span>
+      `;
+      parent.appendChild(placeholder);
+    }
+
+    function formatQuantity(qty, multiplier) {
+      const total = qty * multiplier;
+      return Number.isInteger(total) ? total : total.toFixed(1).replace(".0", "");
+    }
+
+    function updateRecipeBatch(recipeNum, multiplier) {
+      recipeMultipliers[recipeNum] = multiplier;
+      const card = document.getElementById(`receta-${recipeNum}`);
+      if (!card) return;
+
+      let recipeObj = null;
+      for (const mod of MODULES_DATA) {
+        const found = mod.recipes.find(r => r.num === recipeNum);
+        if (found) {
+          recipeObj = found;
+          break;
+        }
+      }
+      if (!recipeObj) return;
+
+      // Actualizar estado activo de los botones 1x, 2x, 3x dentro de esta receta
+      card.querySelectorAll(".recipe-batch-btn").forEach(btn => {
+        btn.classList.toggle("active", parseInt(btn.getAttribute("data-mult"), 10) === multiplier);
+      });
+
+      // Actualizar etiqueta y valor de rendimiento
+      const yieldLabelEl = card.querySelector(".spec-yield-label");
+      const yieldValEl = card.querySelector(".spec-yield-value");
+      if (yieldLabelEl) yieldLabelEl.textContent = `Rendimiento (${multiplier}x)`;
+      if (yieldValEl) yieldValEl.textContent = `${recipeObj.baseYieldCount * multiplier} ${recipeObj.yieldUnit}`;
+
+      // Actualizar encabezado de ingredientes
+      const ingHeadingEl = card.querySelector(".ing-col-heading");
+      if (ingHeadingEl) {
+        ingHeadingEl.textContent = `Ingredientes (${multiplier === 1 ? "1 Lote Base" : multiplier + " Lotes"})`;
+      }
+
+      // Actualizar cantidades de cada ingrediente conservando casillas marcadas
+      card.querySelectorAll(".ing-qty").forEach((qtyEl, idx) => {
+        const baseQty = recipeObj.ingredients[idx]?.qty;
+        if (typeof baseQty === "number") {
+          qtyEl.textContent = formatQuantity(baseQty, multiplier);
+        }
+      });
+    }
+
+    function renderModules() {
+      const container = document.getElementById("modulesContainer");
+      if (!container) return;
+
+      container.innerHTML = MODULES_DATA.map(mod => {
+        const recipesHTML = mod.recipes.map(r => {
+          const mult = recipeMultipliers[r.num] || 1;
+          const scaledYield = `${r.baseYieldCount * mult} ${r.yieldUnit}`;
+
+          return `
+            <article id="receta-${r.num}" class="recipe-card">
+              <div class="recipe-landscape-grid">
+                <!-- Columna Izquierda: Fotografía Apaisada + Ficha Técnica Comercial -->
+                <div class="recipe-left-col">
+                  <figure class="recipe-figure">
+                    <img src="${r.image}" alt="${r.title}" loading="lazy"
+                         onerror="handleImgError(this, '${r.image}', '${r.title.replace(/'/g, "\\'")}')" />
+                  </figure>
+
+                  <div class="recipe-specs-box">
+                    <div class="spec-row">
+                      <span class="spec-label">Preparación</span>
+                      <span class="spec-value">${r.prep}</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-label">Reposado / Frío</span>
+                      <span class="spec-value">${r.rest}</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-label">Vaso sugerido</span>
+                      <span class="spec-value">${r.cupSize}</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-label spec-yield-label">Rendimiento (${mult}x)</span>
+                      <span class="spec-value spec-highlight spec-yield-value">${scaledYield}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Columna Derecha Apaisada: Encabezado + Selector de Lote Individual + Ingredientes y Pasos -->
+                <div class="recipe-right-col">
+                  <header class="recipe-header">
+                    <div class="recipe-title-block">
+                      <div class="recipe-tags-row">
+                        <span class="recipe-number">Preparación ${String(r.num).padStart(2, "0")}</span>
+                        <span class="recipe-vibe-tag ${r.vibeClass}">${r.vibeLabel}</span>
+                      </div>
+                      <h3 class="recipe-title ${r.classicTitle ? "classic-mocha" : ""}">${r.title}</h3>
+                    </div>
+
+                    <div class="recipe-batch-control no-print" role="group" aria-label="Multiplicar lote de esta receta">
+                      <span class="tool-group-label">Lote</span>
+                      <button type="button" class="tool-btn recipe-batch-btn ${mult === 1 ? "active" : ""}" data-recipe="${r.num}" data-mult="1">1x</button>
+                      <button type="button" class="tool-btn recipe-batch-btn ${mult === 2 ? "active" : ""}" data-recipe="${r.num}" data-mult="2">2x</button>
+                      <button type="button" class="tool-btn recipe-batch-btn ${mult === 3 ? "active" : ""}" data-recipe="${r.num}" data-mult="3">3x</button>
+                    </div>
+                  </header>
+
+                  <div class="recipe-parallel-body">
+                    <div>
+                      <h4 class="col-heading ing-col-heading">Ingredientes (${mult === 1 ? "1 Lote Base" : mult + " Lotes"})</h4>
+                      <ul class="ingredients-list">
+                        ${r.ingredients.map(ing => `
+                          <li>
+                            <label class="ing-check-label">
+                              <input type="checkbox" class="ing-checkbox" />
+                              <span><strong class="ing-qty">${formatQuantity(ing.qty, mult)}</strong> ${ing.unit}</span>
+                            </label>
+                          </li>
+                        `).join("")}
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 class="col-heading">Preparación y Armado Paso a Paso</h4>
+                      <ol class="steps-list">
+                        ${r.steps.map(step => `<li>${step}</li>`).join("")}
+                      </ol>
+                    </div>
+                  </div>
+
+                  <footer class="recipe-tip">
+                    <strong>★ Consejo de venta:</strong> ${r.tip}
+                  </footer>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        return `
+          <section id="${mod.id}" class="module-section">
+            <header class="module-header">
+              <div>
+                <p class="section-kicker">${mod.kicker}</p>
+                <h2 class="module-title">${mod.title}</h2>
+                <p class="module-desc">${mod.description}</p>
+              </div>
+            </header>
+            <div class="recipes-stack">
+              ${recipesHTML}
+            </div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    // ==========================================================================
+    // CONTROLES INTERACTIVOS (LOTES INDIVIDUALES, A-/A+, MODO CLARO/OSCURO, NAV)
+    // ==========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      renderModules();
+
+      const root = document.documentElement;
+      const decreaseBtn = document.getElementById("fontDecrease");
+      const increaseBtn = document.getElementById("fontIncrease");
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const themeLabel = document.getElementById("themeLabel");
+      const moduleNav = document.getElementById("moduleNav");
+      const modulesContainer = document.getElementById("modulesContainer");
+
+      // 1. Escalador Independiente de Lotes (1x, 2x, 3x) dentro de cada receta
+      modulesContainer.addEventListener("click", (e) => {
+        const btn = e.target.closest(".recipe-batch-btn");
+        if (!btn) return;
+        const recipeNum = parseInt(btn.getAttribute("data-recipe"), 10);
+        const mult = parseInt(btn.getAttribute("data-mult"), 10);
+        if (recipeNum && mult) {
+          updateRecipeBatch(recipeNum, mult);
+        }
+      });
+
+      // 2. Control de tamaño de letra (14px a 21px)
+      let currentSize = 16;
+      try {
+        const savedSize = parseInt(localStorage.getItem("cayaspo_vasos_h_font"), 10);
+        if (savedSize >= 14 && savedSize <= 21) {
+          currentSize = savedSize;
+          root.style.setProperty("--font-size-base", currentSize + "px");
+        }
+      } catch (e) {}
+
+      function updateFontSize(delta) {
+        currentSize = Math.min(21, Math.max(14, currentSize + delta));
+        root.style.setProperty("--font-size-base", currentSize + "px");
+        try {
+          localStorage.setItem("cayaspo_vasos_h_font", String(currentSize));
+        } catch (e) {}
+      }
+
+      decreaseBtn.addEventListener("click", () => updateFontSize(-1));
+      increaseBtn.addEventListener("click", () => updateFontSize(1));
+
+      // 3. Control de Modo Claro / Oscuro
+      function applyTheme(isDark) {
+        root.classList.toggle("dark", isDark);
+        themeIcon.textContent = isDark ? "☀" : "◐";
+        themeLabel.textContent = isDark ? "Claro" : "Oscuro";
+        try {
+          localStorage.setItem("cayaspo_vasos_h_theme", isDark ? "dark" : "light");
+        } catch (e) {}
+      }
+
+      try {
+        const savedTheme = localStorage.getItem("cayaspo_vasos_h_theme");
+        if (savedTheme === "dark") {
+          applyTheme(true);
+        }
+      } catch (e) {}
+
+      themeToggle.addEventListener("click", () => {
+        applyTheme(!root.classList.contains("dark"));
+      });
+
+      // 4. Navegación rápida por Módulos
+      moduleNav.addEventListener("change", (e) => {
+        const target = document.querySelector(e.target.value);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
